@@ -6,7 +6,7 @@ CS student at the **University of Pennsylvania**.
 
 ## About Me
 
-- At **Naïve**, I worked on an event-sourced memory system where an LLM curator distills conversations into verified, supersedable facts — reconciled against reality
+- At **Naïve**, I worked on an event-sourced memory system where an LLM curator distills conversations into verified, supersedable facts 
 - Built a coevolutionary loop pitting GEPA against traditional RL, hardening the defender 7× (HarmBench attack success rate 0.42 → 0.06 over four adversarial stages) while achieving 200–250× faster attacks than PAIR via single-pass generation. [Prompt Optimization](https://github.com/05rentao/prompt-optimization)
 - Exec board at [Hack4Impact](https://hack4impact.org/), building software for nonprofits
 - Technical Lead for [Penn Spark](https://pennspark.org/), where I led a team of four to build [Franki](https://github.com/sarinadfernandez-create/franki) a Kalshi style web app for Penn students.
